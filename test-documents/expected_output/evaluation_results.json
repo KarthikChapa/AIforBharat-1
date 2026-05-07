@@ -1,0 +1,411 @@
+{
+  "tender_id": "CRPF/CE/WORKS/2025-26/NIT-047",
+  "tender_name": "Construction of Multi-Storey Residential Quarters (Type-III & Type-IV) for CRPF Personnel at Group Centre, Bengaluru",
+  "evaluation_date": "2025-04-16",
+  "criteria_extracted": [
+    {
+      "id": "C1",
+      "category": "technical",
+      "description": "Minimum 3 similar construction works completed in last 7 years, each ≥ ₹2 Crore",
+      "type": "mandatory",
+      "threshold": {
+        "min_projects": 3,
+        "min_value_per_project": 20000000,
+        "lookback_years": 7,
+        "similar_work_definition": "Multi-storey residential buildings (G+3 or above), institutional buildings, or government quarters"
+      }
+    },
+    {
+      "id": "C2",
+      "category": "technical",
+      "description": "Minimum 5 years of continuous operation",
+      "type": "mandatory",
+      "threshold": {
+        "min_years": 5
+      }
+    },
+    {
+      "id": "C3",
+      "category": "technical",
+      "description": "Technical personnel: 1 B.E. Civil (10+ yrs), 1 Architect, 2 Diploma holders",
+      "type": "mandatory",
+      "threshold": {
+        "civil_engineer_min_experience": 10,
+        "architect_required": true,
+        "diploma_holders_min": 2
+      }
+    },
+    {
+      "id": "C4",
+      "category": "financial",
+      "description": "Average annual turnover ≥ ₹5 Crore (last 3 FYs)",
+      "type": "mandatory",
+      "threshold": {
+        "min_avg_turnover": 50000000,
+        "years": ["2021-22", "2022-23", "2023-24"]
+      }
+    },
+    {
+      "id": "C5",
+      "category": "financial",
+      "description": "Positive net worth as on 31st March 2024",
+      "type": "mandatory",
+      "threshold": {
+        "net_worth": "positive"
+      }
+    },
+    {
+      "id": "C6",
+      "category": "compliance",
+      "description": "Valid GST Registration (active status)",
+      "type": "mandatory"
+    },
+    {
+      "id": "C7",
+      "category": "compliance",
+      "description": "Valid ISO 9001:2015 certification (not expired as on bid submission date)",
+      "type": "mandatory",
+      "threshold": {
+        "valid_on_date": "2025-04-15"
+      }
+    },
+    {
+      "id": "C8",
+      "category": "compliance",
+      "description": "Not blacklisted by any Central/State Government department in last 5 years",
+      "type": "mandatory"
+    }
+  ],
+  "bidder_evaluations": [
+    {
+      "bidder_name": "M/s Rajendra Construction Private Limited",
+      "bidder_id": "bidder_1",
+      "overall_verdict": "ELIGIBLE",
+      "overall_confidence": "HIGH",
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Bidder has 4 completed works in last 7 years qualifying as similar work: (1) G+4 Residential Quarters at CISF Campus - ₹4.92 Cr (2023), (2) G+5 Hostel Building - ₹6.18 Cr (2024), (3) G+4 Married Accommodation at Military Station - ₹8.52 Cr (2022), (4) G+3 Community Centre - ₹3.08 Cr (2024). All are ≥₹2 Cr and qualify as multi-storey institutional/residential buildings. Exceeds requirement of 3.",
+          "source_documents": ["experience_certificates.md"],
+          "extracted_values": {
+            "qualifying_projects": 4,
+            "project_values": [49200000, 61800000, 85200000, 30800000]
+          }
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Company incorporated on 14th August 2012. As of bid submission (15 April 2025), the company has been in operation for approximately 12.7 years. Exceeds 5-year requirement.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "incorporation_date": "2012-08-14",
+            "years_of_operation": 12.7
+          }
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Bidder has: Mr. Suresh Babu K. (B.E. Civil, M.Tech, 18 years) as Chief Engineer, Ms. Priya Nair (B.Arch, 12 years) as Architect, and Mr. Venkatesh R. + Mr. Anil Kumar (both Diploma, 15 and 10 years respectively) as Diploma holders. All requirements met.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "civil_engineer": "Suresh Babu K., 18 years",
+            "architect": "Priya Nair, 12 years",
+            "diploma_holders": ["Venkatesh R., 15 years", "Anil Kumar, 10 years"]
+          }
+        },
+        {
+          "criterion_id": "C4",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Average annual turnover for last 3 FYs: ₹8,67,78,333 (₹8.68 Cr). Computed from FY 2023-24: ₹9.85 Cr, FY 2022-23: ₹8.72 Cr, FY 2021-22: ₹7.46 Cr. Significantly exceeds ₹5 Cr threshold.",
+          "source_documents": ["financial_statement.md"],
+          "extracted_values": {
+            "fy_2023_24": 98545000,
+            "fy_2022_23": 87230000,
+            "fy_2021_22": 74560000,
+            "average": 86778333
+          }
+        },
+        {
+          "criterion_id": "C5",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Net worth as on 31st March 2024 is ₹5,35,60,000 (positive). Share Capital ₹1.50 Cr + Reserves ₹3.86 Cr.",
+          "source_documents": ["financial_statement.md"],
+          "extracted_values": {
+            "net_worth": 53560000,
+            "is_positive": true
+          }
+        },
+        {
+          "criterion_id": "C6",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "GSTIN 29AABCR4567K1Z5 is active. Last return (GSTR-3B March 2025) filed on 20/04/2025. Registration type: Regular.",
+          "source_documents": ["gst_certificate.md"],
+          "extracted_values": {
+            "gstin": "29AABCR4567K1Z5",
+            "status": "ACTIVE",
+            "last_return": "March 2025"
+          }
+        },
+        {
+          "criterion_id": "C7",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "ISO 9001:2015 certificate (No. QMS/IND/2023/BLR-4521) valid until 9th December 2026. Certificate is valid as on bid submission date (15 April 2025). Issued by Bureau Veritas, NABCB accredited.",
+          "source_documents": ["iso_certificate.md"],
+          "extracted_values": {
+            "certificate_no": "QMS/IND/2023/BLR-4521",
+            "valid_until": "2026-12-09",
+            "is_valid_on_submission_date": true
+          }
+        },
+        {
+          "criterion_id": "C8",
+          "verdict": "ELIGIBLE",
+          "confidence": "MEDIUM",
+          "explanation": "Company profile does not mention any blacklisting. Self-declaration of non-blacklisting is expected as part of submission. No adverse information found in submitted documents.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "blacklisting_mentioned": false,
+            "self_declaration_present": "assumed_in_submission"
+          }
+        }
+      ]
+    },
+    {
+      "bidder_name": "M/s Gupta Builders",
+      "bidder_id": "bidder_2",
+      "overall_verdict": "NOT_ELIGIBLE",
+      "overall_confidence": "HIGH",
+      "disqualification_reasons": [
+        "Average annual turnover (₹1.35 Cr) is far below required ₹5 Cr",
+        "No qualifying similar works (none are multi-storey G+3+ or ≥₹2 Cr)",
+        "Only 4 years of operation (established June 2021), requires minimum 5 years",
+        "ISO 9001:2015 certification not submitted",
+        "Insufficient technical personnel"
+      ],
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "NOT_ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Bidder has NO qualifying similar works. Completed works are: (1) School renovation - ₹28 Lakhs (not construction, below ₹2 Cr), (2) Public toilet G/F - ₹19 Lakhs (single storey, below ₹2 Cr), (3) Individual house G+2 - ₹85 Lakhs (private, not institutional/govt quarters, below ₹2 Cr). None meet the criteria of multi-storey (G+3+) institutional/residential buildings ≥₹2 Cr.",
+          "source_documents": ["experience_certificates.md"],
+          "extracted_values": {
+            "qualifying_projects": 0,
+            "total_projects": 3,
+            "reason": "No project meets value threshold (₹2 Cr) or type requirement (G+3 or above)"
+          }
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "NOT_ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Firm established on 5th June 2021. As of bid submission (15 April 2025), only approximately 3.9 years of operation. Does not meet 5-year minimum requirement.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "establishment_date": "2021-06-05",
+            "years_of_operation": 3.9
+          }
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "NOT_ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Bidder has only: Mr. Ramesh Gupta (B.E. Civil, 6 years - does not meet 10+ year requirement) and Mr. Sunil K. (Diploma, 4 years - only 1 diploma holder, needs 2). No architect on rolls.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "civil_engineer_experience": 6,
+            "architect_present": false,
+            "diploma_holders": 1
+          }
+        },
+        {
+          "criterion_id": "C4",
+          "verdict": "NOT_ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Average annual turnover: ₹1,35,43,333 (₹1.35 Cr). Required: ₹5 Cr. Shortfall of ₹3.65 Cr (73% below threshold).",
+          "source_documents": ["financial_statement.md"],
+          "extracted_values": {
+            "fy_2023_24": 18540000,
+            "fy_2022_23": 14260000,
+            "fy_2021_22": 7830000,
+            "average": 13543333
+          }
+        },
+        {
+          "criterion_id": "C5",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Net worth is ₹56,20,000 (positive). Criterion met.",
+          "source_documents": ["financial_statement.md"],
+          "extracted_values": {
+            "net_worth": 5620000,
+            "is_positive": true
+          }
+        },
+        {
+          "criterion_id": "C6",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "GSTIN 29ABCPG5678R1Z3 is active. Last return filed for March 2025.",
+          "source_documents": ["gst_certificate.md"],
+          "extracted_values": {
+            "gstin": "29ABCPG5678R1Z3",
+            "status": "ACTIVE"
+          }
+        },
+        {
+          "criterion_id": "C7",
+          "verdict": "NOT_ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "No ISO 9001:2015 certificate submitted. Company profile only mentions MSME registration and Class-III PWD registration. ISO certification is a mandatory requirement.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "iso_certificate_submitted": false
+          }
+        },
+        {
+          "criterion_id": "C8",
+          "verdict": "ELIGIBLE",
+          "confidence": "MEDIUM",
+          "explanation": "No mention of blacklisting in submitted documents.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "blacklisting_mentioned": false
+          }
+        }
+      ]
+    },
+    {
+      "bidder_name": "M/s Southern Infra Projects LLP",
+      "bidder_id": "bidder_3",
+      "overall_verdict": "NEEDS_MANUAL_REVIEW",
+      "overall_confidence": "MEDIUM",
+      "review_reasons": [
+        "Average turnover (₹4.99 Cr) is marginally below ₹5 Cr threshold - auditor notes possible alternative calculation",
+        "Only 1 clearly qualifying similar work; 2 others have ambiguities (sub-contract work, G+2 building)",
+        "ISO certificate expired on 4 Jan 2025 but renewal application pending",
+        "Years of operation ambiguous - LLP formed 2017 (7.5 yrs) but predecessor firm from 2010 (14+ yrs)"
+      ],
+      "criteria_results": [
+        {
+          "criterion_id": "C1",
+          "verdict": "NEEDS_MANUAL_REVIEW",
+          "confidence": "LOW",
+          "explanation": "Only 1 work clearly qualifies: G+3 Office Building for CPWD Chennai (₹3.52 Cr, 2023). Two others are ambiguous: (a) G+12 Residential Tower - ₹8.20 Cr but executed as SUB-CONTRACTOR to private developer, not direct contract; (b) G+2 ITI Building - ₹2.15 Cr, institutional but only G+2 (tender requires G+3+). If sub-contract and G+2 works are accepted, bidder has 3 qualifying works. If not, only 1. Requires human interpretation of 'similar work' definition.",
+          "source_documents": ["experience_certificates.md"],
+          "extracted_values": {
+            "clearly_qualifying": 1,
+            "ambiguous": 2,
+            "ambiguity_reasons": [
+              "Certificate 2: Sub-contract work for private developer - does this count as 'successfully completed'?",
+              "Certificate 3: G+2 building - tender specifies G+3 or above"
+            ]
+          }
+        },
+        {
+          "criterion_id": "C2",
+          "verdict": "NEEDS_MANUAL_REVIEW",
+          "confidence": "MEDIUM",
+          "explanation": "LLP incorporated 22 November 2017 (7.5 years). However, it was converted from 'Southern Construction Co.' established in 2010. If predecessor firm's tenure counts, experience is 14+ years. If only LLP registration date counts, it's 7.5 years (still meets 5-year requirement). The ambiguity is whether the conversion affects continuity of operation.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "llp_incorporation": "2017-11-22",
+            "predecessor_established": "2010",
+            "years_as_llp": 7.5,
+            "years_including_predecessor": 14
+          }
+        },
+        {
+          "criterion_id": "C3",
+          "verdict": "ELIGIBLE",
+          "confidence": "MEDIUM",
+          "explanation": "Mr. Anand Rao (B.E. Civil, M.Tech, 15 years) meets civil engineer requirement. However, no dedicated Architect is listed. Mr. Deepak S. (B.E. Civil, 9 years) and Mr. Ravi Kumar (Diploma, 7 years) provide some coverage but only 1 diploma holder is listed. Needs verification of full team roster.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "civil_engineer": "Anand Rao, 15 years",
+            "architect_present": false,
+            "diploma_holders": 1,
+            "note": "Personnel list may be incomplete"
+          }
+        },
+        {
+          "criterion_id": "C4",
+          "verdict": "NEEDS_MANUAL_REVIEW",
+          "confidence": "LOW",
+          "explanation": "Average annual turnover as stated: ₹4,98,86,667 (₹4.99 Cr). This is ₹1,13,333 BELOW the ₹5 Cr threshold (shortfall of 0.02%). Auditor's note suggests alternative revenue recognition (Ind AS 115) could bring average to ₹5.04 Cr. The difference is marginal and depends on accounting treatment interpretation. Requires human decision on whether to accept.",
+          "source_documents": ["financial_statement.md"],
+          "extracted_values": {
+            "fy_2023_24": 61280000,
+            "fy_2022_23": 48530000,
+            "fy_2021_22": 39850000,
+            "average": 49886667,
+            "threshold": 50000000,
+            "shortfall": 113333,
+            "shortfall_percentage": 0.23
+          }
+        },
+        {
+          "criterion_id": "C5",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "Net worth is ₹2,85,80,000 (positive). Criterion met.",
+          "source_documents": ["financial_statement.md"],
+          "extracted_values": {
+            "net_worth": 28580000,
+            "is_positive": true
+          }
+        },
+        {
+          "criterion_id": "C6",
+          "verdict": "ELIGIBLE",
+          "confidence": "HIGH",
+          "explanation": "GSTIN 29ABYFS9876L1Z8 is active. Last return filed for March 2025.",
+          "source_documents": ["gst_certificate.md"],
+          "extracted_values": {
+            "gstin": "29ABYFS9876L1Z8",
+            "status": "ACTIVE"
+          }
+        },
+        {
+          "criterion_id": "C7",
+          "verdict": "NEEDS_MANUAL_REVIEW",
+          "confidence": "LOW",
+          "explanation": "ISO 9001:2015 certificate (No. QMS/2022/SIP-789) EXPIRED on 4th January 2025. Bid submission date is 15th April 2025. Strictly, the certificate is not valid. However, company states renewal application was submitted on 15 December 2024 and renewal is pending. Second surveillance was completed in August 2024. The question is whether a pending renewal with completed surveillance constitutes 'valid certification'. Tender language says 'must be valid (not expired)' which strictly means this FAILS. But manual review may consider the renewal-in-progress.",
+          "source_documents": ["iso_certificate.md", "company_profile.md"],
+          "extracted_values": {
+            "certificate_no": "QMS/2022/SIP-789",
+            "valid_until": "2025-01-04",
+            "is_expired": true,
+            "renewal_pending": true,
+            "renewal_application_date": "2024-12-15"
+          }
+        },
+        {
+          "criterion_id": "C8",
+          "verdict": "ELIGIBLE",
+          "confidence": "MEDIUM",
+          "explanation": "No mention of blacklisting in submitted documents.",
+          "source_documents": ["company_profile.md"],
+          "extracted_values": {
+            "blacklisting_mentioned": false
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_bidders": 3,
+    "eligible": 1,
+    "not_eligible": 1,
+    "needs_review": 1,
+    "evaluation_notes": "Bidder 1 (Rajendra Construction) clearly meets all criteria. Bidder 2 (Gupta Builders) fails on multiple mandatory criteria. Bidder 3 (Southern Infra) has multiple borderline/ambiguous situations requiring human judgment."
+  }
+}
